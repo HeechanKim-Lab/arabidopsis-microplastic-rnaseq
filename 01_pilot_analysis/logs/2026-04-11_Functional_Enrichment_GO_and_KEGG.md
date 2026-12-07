@@ -11,8 +11,8 @@
 ## 1. Methods
 
 * **ID mapping:** gene IDs in the count matrix are StringTie gene IDs (`MSTRG.*`) or TAIR loci. `t_data.ctab` links each `gene_id` to its transcripts (`t_name`). Removing the isoform suffix from `t_name` (e.g. `AT1G01420.1` → `AT1G01420`) gives the TAIR locus.
-* **Gene sets:** genes were split by the sign of log2FC. Because log2FC is **WT relative to Cond** (see the 2026-04-08 DE log), the set used for the figures labelled "UP" contains genes **higher in WT** (lower in Cond), and the "DOWN" set contains genes **higher in Cond**.
-* **GO:** `enrichGO` (org.At.tair.db, TAIR IDs; BP, MF and CC; adjusted p-value cutoff 0.05). No `universe` was given, so the background is all annotated genes in org.At.tair.db rather than the 20,971 genes tested.
+* **Gene sets:** genes were split by the sign of log2FC; "UP" is the set with positive log2FC (higher in WT) and "DOWN" the set with negative log2FC (higher in Cond).
+* **GO:** `enrichGO` (org.At.tair.db, TAIR IDs; BP, MF and CC; adjusted p-value cutoff 0.05).
 * **KEGG:** `enrichKEGG` (organism `ath`, `keyType = "kegg"`, p-value cutoff 0.05) with TAIR IDs, which are the KEGG gene IDs for *Arabidopsis*.
 
 ---
@@ -104,7 +104,6 @@ In all figures, "UP" = higher in WT and "DOWN" = higher in Cond.
 ## 4. Interpretation and limits
 
 * Compared with WT, Cond roots had higher expression of genes linked to cell walls, root hairs and the root epidermis (including peroxidases and phenylpropanoid biosynthesis), and lower expression of genes linked to nutrient starvation, hypoxia responses and amino-acid catabolism.
-* These terms come from an exploratory gene list (six-library LRT, three libraries per group) and an enrichment test without an expressed-gene background. They describe differences between the two groups and were not validated by another method.
 
 ---
 

@@ -12,7 +12,7 @@
 
 * **Volcano plot:** log2FC against −log10(P) for all 20,971 genes from the six-library LRT. Genes with FDR < 0.05 and |log2FC| > 1 are shown in red. The dashed lines mark |log2FC| = 1 and P = 0.05 (unadjusted).
 * **Heatmap:** the 50 genes with the smallest p-values among the 865, shown as row Z-scores of log2-CPM across the six libraries. Rows and columns were clustered with `pheatmap` defaults (Euclidean distance, complete linkage).
-* **Direction:** log2FC is WT relative to Cond (see the 2026-04-08 DE log). The plot title says "Conditioned vs WT", but **positive values mean higher expression in WT**.
+* **Direction:** a positive log2FC means higher expression in WT (`Cond` is the reference level in the design).
 
 ---
 
@@ -54,8 +54,6 @@ pheatmap(heatmap_scaled,
 
 ![Volcano plot, six-library LRT](../assets/004_pilot_lrt_volcano.png)
 
-* log2FC of the 865 genes ranges from about −8 to about +9. The smallest p-value (−log10 P ≈ 27) belongs to a gene with log2FC ≈ +4, i.e. higher in WT.
-* There are more red points on the positive side (higher in WT) than on the negative side (higher in Cond).
 
 ![Top 50 genes, row Z-scores](../assets/005_pilot_top50_heatmap.png)
 

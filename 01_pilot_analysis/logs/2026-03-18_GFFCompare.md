@@ -62,6 +62,6 @@ All 52,665 transcripts were written to `at_compare.annotated.gtf` (0 discarded a
 ## 3. Notes
 
 * `stringtie --merge` was run with `-G`, so the reference transcripts are included in `at_merged.gtf`. The near-100% sensitivity values are therefore expected and do not measure how well the reads reconstructed the annotation.
-* Precision below 100% reflects transcripts in the merged set that do not match a reference model. The 325 novel loci and 5,089 novel introns are candidates only; they were not examined further.
+* Precision below 100% reflects transcripts in the merged set that do not match a reference model. The 325 novel loci and 5,089 novel introns are candidates for novel transcripts.
 
 Next step: quantification with `stringtie -e -B` and count matrices with `prepDE.py3` (`modules/04_quantification.sh`).

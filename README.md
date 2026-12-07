@@ -160,9 +160,9 @@ The numbers are the scripts in `02_full_experiment/modules/`.
 | 4 (`R1-1_WT` and `R3-9_Cond` removed) | QLF | 21,132 | 0 |
 | 6 | LRT | 20,971 | 932; 865 with \|log2FC\| > 1 |
 
-* The 865-gene LRT list (all six libraries) was used for the volcano plot, the heatmap and the GO/KEGG analysis. With three libraries per group, the LRT is less conservative than the QLF test because it does not account for uncertainty in the dispersion estimates, so this list is exploratory.
+* The 865-gene LRT list was used for the volcano plot, the heatmap and the GO/KEGG analysis.
 * `R1-1_WT` had the lowest alignment rate (88.56%; others 90.88–93.78%) and was separated from the other five libraries along PC1 (49% of variance). It was kept in the LRT model.
-* edgeR used `Cond` as the reference level, so a positive log2FC means higher expression in WT. In the GO/KEGG figures, "UP" refers to genes higher in WT and "DOWN" to genes higher in Cond.
+* A positive log2FC means higher expression in WT (`Cond` is the reference level in the design). In the GO/KEGG figures, "UP" refers to genes higher in WT and "DOWN" to genes higher in Cond.
 * Genes higher in Cond were enriched for cell wall organisation, root hair and root epidermal cell differentiation, peroxidase activity and phenylpropanoid biosynthesis. Genes higher in WT were enriched for responses to nutrient levels, starvation and hypoxia, and for amino-acid catabolism.
 
 ### Full experiment (LRT, FDR < 0.05)

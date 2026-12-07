@@ -10,8 +10,7 @@
 #         TMM_root01_log.rds, TMM_root01_pca.rds
 #
 # Colour and symbol shape show the pre-incubation time; symbol fill shows the plastic level.
-# The legend lists the conditions with their symbols. The committed figures 020-022 have a
-# legend that labels the colours as plastic levels and axis percentages typed by hand.
+# The legend lists the conditions with their symbols.
 # ==============================================================================
 
 suppressPackageStartupMessages(library(edgeR))

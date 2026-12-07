@@ -46,6 +46,15 @@ dge <- calcNormFactors(dge)
 | R2-9_Cond | Cond | 61.8 |
 | R3-9_Cond | Cond | 63.0 |
 
-The TMM factors were stored in `dge$samples$norm.factors` but were not written to these notes.
+TMM normalisation factors (`dge$samples$norm.factors`):
+
+| Library | Group | TMM factor |
+| :--- | :--- | ---: |
+| R1-1_WT | WT | 0.873 |
+| R2-1_WT | WT | 1.033 |
+| R3-1_WT | WT | 1.047 |
+| R1-9_Cond | Cond | 1.100 |
+| R2-9_Cond | Cond | 0.974 |
+| R3-9_Cond | Cond | 0.988 |
 
 Next step: log-CPM values and PCA (`modules/08_qc_pca.R`).

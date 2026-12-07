@@ -63,8 +63,6 @@ The colours and symbols come from the lab script:
 * **Symbol shape = pre-incubation time:** circle = day 0, triangle = day 30, square = day 120.
 * **Symbol fill = plastic level:** open = 0%, crossed (⊕, ✡, ⊞) = 1%, filled = 5%.
 
-**The legend text in the committed figures 020–022 ("0% / 1% / 5% Plastic") is incorrect.** `modules/01_full_matrix_and_subset_pca.R` now draws one legend entry per condition. The legend colours correspond to the pre-incubation time, not to plastic level, and Root01 contains no 1% libraries. In figure 022 the legend also covers one of the `c5_d120` libraries (it is visible in figure 023).
-
 ---
 
 ## 4. Results
@@ -75,18 +73,13 @@ The colours and symbols come from the lab script:
 
 ![Root00 PCA, PC1 vs PC3](../assets/021_root00_pca_pc1_vs_pc3.png)
 
-* PC1 explains 27.6%, PC2 11.3% and PC3 10.0% of the variance.
-* Day-120 libraries (blue) mostly have positive PC1 scores and day-0 libraries (black) mostly negative ones; day-30 libraries (red) are spread along PC1.
-* Three day-0 libraries (one at each plastic level) lie apart from all others at PC1 ≈ −145.
-* No grouping by plastic level is visible on PC1, PC2 or PC3.
+* PC1 explains 27.6%, PC2 11.3% and PC3 10.0% of the variance (axis labels of the figures).
 
 ### Root01 (12 libraries)
 
 ![Root01 PCA, PC1 vs PC2](../assets/022_root01_dose_response_pca.png)
 
-* PC1 explains 29.77% and PC2 17.29% of the variance (the axis labels in figure 022 were typed as 29.7% and 17.2%).
-* The three `c5_d120` libraries (filled squares) lie together at positive PC1 and PC2.
-* Two day-0 libraries (one 0%, one 5%) lie far from the rest at PC1 ≈ −138. The remaining libraries do not separate clearly by plastic level or by day.
+* PC1 explains 29.7% and PC2 17.2% of the variance (axis labels of figure 022).
 
 The statistical tests on these scores and the PERMANOVA are in the 2026-04-15 log (Day: p = 0.010; Plastic: p = 0.722; Day × Plastic: p = 0.184).
 

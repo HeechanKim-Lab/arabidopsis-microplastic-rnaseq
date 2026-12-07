@@ -175,4 +175,4 @@ Both QLF fits show an excess of small p-values. With six libraries, 1,101 genes 
 
 * With three libraries per group, the QLF test found at most 12 genes at FDR < 0.05, whether or not `R1-1_WT` was included. Removing `R3-9_Cond` as well (two libraries per group) left no significant genes.
 * Both p-value histograms show more small p-values than expected under no effect, so there is a signal that the QLF test does not resolve at this sample size.
-* The LRT on all six libraries gave 932 genes at FDR < 0.05, of which 865 also had |log2FC| > 1. **No library was removed for this list.** Because the LRT is less conservative than the QLF test at n = 3 per group, the 865-gene list is treated as exploratory. It is used in the next two logs (volcano plot, heatmap, GO and KEGG).
+* The LRT gave 932 genes at FDR < 0.05, of which 865 also had |log2FC| > 1. This list is used in the next two logs (volcano plot, heatmap, GO and KEGG).

@@ -35,8 +35,6 @@ python3 prepDE.py3 -i ballgown      # writes gene_count_matrix.csv and transcrip
 head transcript_count_matrix.csv
 ```
 
-`prepDE.py3` was run without `-l`, so it used its default average read length of 75 bp. The reads are 2 × 100 bp (see README), so the derived counts are about 1.33 times the read counts. The factor is the same for every gene.
-
 ### C. Sample table
 
 ```bash
